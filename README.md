@@ -26,7 +26,7 @@ A chair, a wall and a towel are enough.
 - **Shows each move.** An animated figure does it from the side, the front or in 3D, with the working muscles in colour.
 - **Guides the session.** Aikio counts reps and rest, then shows what comes next. You rate how hard it felt, and the next session adjusts.
 - **Fits your day.** Say how you feel and how long you have: the full session, or 20, 15 or 10 minutes.
-- **Keeps your health in view.** Your answers and painful areas rule out or soften moves such as floor work, bending, or balance without support.
+- **Takes your health answers into account.** Your answers and painful areas rule out or soften moves such as floor work, bending, or balance without support.
 - **Is easy to read.** Larger text, light or dark, in English and French.
 
 ## Start
@@ -42,7 +42,7 @@ Aikio is in early access. To write to us, open **You** in the app, then **Help a
 Your answers, plan and history are kept in your browser. They are stored in your account only if you agree, and you can delete that copy from the app. There is no tracking. The full details are on [the site](https://aikio.johnsonprinceraphael.workers.dev/#priv).
 
 > [!IMPORTANT]
-> Aikio is not medical advice. With chest pain, dizziness or a heart condition, see a doctor before you start.
+> Aikio is a general fitness app. It does not diagnose, treat or prevent any condition, and it is not medical advice. With chest pain, dizziness or a heart condition, see a doctor before you start.
 
 ---
 
@@ -52,7 +52,7 @@ Your answers, plan and history are kept in your browser. They are stored in your
 
 **Une courte séance, choisie pour vous.**
 
-Force et mobilité à la maison, pour les débutants et les personnes âgées.<br>
+Force et mobilité à la maison, pour les débutants et les aînés.<br>
 Une chaise, un mur et une serviette suffisent.
 
 [**Ouvrir Aikio**](https://aikio.johnsonprinceraphael.workers.dev)
@@ -72,7 +72,7 @@ Une chaise, un mur et une serviette suffisent.
 - **Chaque mouvement est montré.** Une figure animée le fait de profil, de face ou en 3D, avec les muscles sollicités en couleur.
 - **La séance est guidée.** Aikio compte les répétitions et le repos, puis montre la suite. Vous notez votre ressenti, et la séance suivante s’ajuste.
 - **À votre rythme.** Dites comment vous vous sentez et le temps que vous avez : la séance complète, ou 20, 15 ou 10 minutes.
-- **La santé d’abord.** Vos réponses et vos zones douloureuses écartent ou adoucissent certains mouvements : au sol, penché, ou en équilibre sans appui.
+- **Tient compte de vos réponses de santé.** Vos réponses et vos zones douloureuses écartent ou adoucissent certains mouvements : au sol, penché, ou en équilibre sans appui.
 - **Facile à lire.** Texte plus grand, clair ou sombre, en français et en anglais.
 
 ### Commencer
@@ -85,10 +85,10 @@ Aikio est en accès anticipé. Pour nous écrire, ouvrez **Vous** dans l’appli
 
 ### Confidentialité
 
-Vos réponses, votre programme et votre historique sont gardés dans votre navigateur. Ils ne sont conservés dans votre compte que si vous l’acceptez, et vous pouvez supprimer cette copie depuis l’appli. Aucun suivi. Tous les détails sont sur [le site](https://aikio.johnsonprinceraphael.workers.dev/#priv).
+Vos réponses, votre programme et votre historique sont gardés dans votre navigateur. Ils ne sont conservés dans votre compte que si vous l’acceptez, et vous pouvez supprimer cette copie depuis l’appli. Aucun pistage. Tous les détails sont sur [le site](https://aikio.johnsonprinceraphael.workers.dev/#priv).
 
 > [!IMPORTANT]
-> Aikio ne remplace pas un avis médical. En cas de douleur à la poitrine, d’étourdissements ou de problème cardiaque, consultez un médecin avant de commencer.
+> Aikio est une appli de mise en forme générale. Elle ne pose pas de diagnostic, ne traite et ne prévient aucun problème de santé, et ne remplace pas un avis médical. En cas de douleur à la poitrine, d’étourdissements ou de problème cardiaque, consultez un médecin avant de commencer.
 
 ---
 
