@@ -39,7 +39,7 @@ Aikio is in early access. To write to us, open **You** in the app, then **Help a
 
 ## Privacy
 
-Your answers, plan and history are kept in your browser. They are stored in your account only if you agree, and you can delete that copy from the app. There is no tracking. The full details are on [the site](https://aikio.johnsonprinceraphael.workers.dev/#priv).
+Your answers, plan and history are kept in your browser. They are stored in your account only if you agree, and you can delete that copy from the app. There is no tracking. The number of sessions you do each week is sent only if you agree, without your name. The full details are on [the site](https://aikio.johnsonprinceraphael.workers.dev/#priv).
 
 > [!IMPORTANT]
 > Aikio is a general fitness app. It does not diagnose, treat or prevent any condition, and it is not medical advice. With chest pain, dizziness or a heart condition, see a doctor before you start.
@@ -85,7 +85,7 @@ Aikio est en accès anticipé. Pour nous écrire, ouvrez **Vous** dans l’appli
 
 ### Confidentialité
 
-Vos réponses, votre programme et votre historique sont gardés dans votre navigateur. Ils ne sont conservés dans votre compte que si vous l’acceptez, et vous pouvez supprimer cette copie depuis l’appli. Aucun pistage. Tous les détails sont sur [le site](https://aikio.johnsonprinceraphael.workers.dev/#priv).
+Vos réponses, votre programme et votre historique sont gardés dans votre navigateur. Ils ne sont conservés dans votre compte que si vous l’acceptez, et vous pouvez supprimer cette copie depuis l’appli. Aucun pistage. Votre nombre de séances par semaine est envoyé seulement si vous l’acceptez, sans votre nom. Tous les détails sont sur [le site](https://aikio.johnsonprinceraphael.workers.dev/#priv).
 
 > [!IMPORTANT]
 > Aikio est une appli de mise en forme générale. Elle ne pose pas de diagnostic, ne traite et ne prévient aucun problème de santé, et ne remplace pas un avis médical. En cas de douleur à la poitrine, d’étourdissements ou de problème cardiaque, consultez un médecin avant de commencer.
